@@ -1,8 +1,8 @@
-💖 Valentine Cute - Interactive Proposal
+# 💖 Valentine Cute - Interactive Proposal
 
 A sweet and playful interactive website to ask someone to be your Valentine. This project features a "stubborn" No button that triggers various emotional stages and a growing Yes button that eventually takes over the screen! 🌹✨
 
-🌟 Key Features
+# 🌟 Key Features
 
 Dynamic Interaction: The "No" button changes its text and updates the sticker (GIF) to reflect different emotional stages (from confused to crying).
 
@@ -12,7 +12,7 @@ Floating Button Logic: After several attempts, the "No" button starts teleportin
 
 Success Screen: A heartwarming transition with a cute celebration GIF once "Yes" is selected.
 
-🛠 Tech Stack
+# 🛠 Tech Stack
 
 HTML5 – Website structure.
 
@@ -22,7 +22,7 @@ Vanilla JavaScript – Handles the logic for button growth, sticker swapping, an
 
 Tenor Assets – High-quality cute animated stickers.
 
-🖥 Local Setup
+# 🖥 Local Setup
 
 This is a lightweight static project. No installation or npm is required.
 
@@ -39,7 +39,7 @@ cd valentine-cute/"Free Code"
 Run the project
 Simply open the valentine-cute.html file in any modern web browser to see the magic.
 
-🔗 Social Media
+# 🔗 Social Media
 
 Follow me for more creative web projects and interactive UI content:
 
@@ -48,11 +48,11 @@ Instagram: [@fazescript](https://www.instagram.com/fazescript?igsh=dXB5MGozbHppa
 Youtube: [@Fazescript](https://youtube.com/@fazescript?si=-ConkNouCS2CfNWm)
 
 
-⭐ Support
+# ⭐ Support
 
 If this project helped you get a "Yes!", please consider giving it a ⭐ on GitHub. It means a lot! 🫶
 
-⚠️ License & Usage
+# ⚠️ License & Usage
 
 Free Version (Personal Use)
 
